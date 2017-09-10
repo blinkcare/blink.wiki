@@ -1,12 +1,12 @@
 ## Inspiration
 
-Our inspiration for this project came from [a paper](http://www.wearabletechnologyinsights.com/articles/11443/powering-devices-through-blinking) published on an accurate method of detecting blinks, but it used complicated and obscure materials that were expensive and hard to find. Therefore, we decided to make our own *accurate, low cost blink detector* that would allow patients who aren't able to communicate to be able to through blinking. In addition, we saw that current technologies cost thousands of dollars and still relied on less accurate cameras.
+Our inspiration for this project came from [a paper](http://www.wearabletechnologyinsights.com/articles/11443/powering-devices-through-blinking) published on an accurate method of detecting blinks, but it used complicated and obscure materials that were expensive and hard to find. Therefore, we decided to make our own **accurate, low cost blink detector** that would allow patients who aren't able to communicate to be able to through blinking. In addition, we saw that current technologies cost thousands of dollars and still relied on less accurate cameras.
 
 ## What it does
 
 Blink acts as a communication device for patients who cannot otherwise communicate, while being much more affordable and accurate than current technologies on the market. Currently, [als.org](http://www.alsa.org/als-care/augmentative-communication/communication-guide.html) recommends a $10,000 solution as the high tech way to communicate, which is out of the price league for many people. 
 
-Using a modified version of *Morse code*, you can blink out letters and special characters into full words. In addition to transcribing what an otherwise non-communicative person would say, it integrates with various services that people would normally use, such as *weather*, *news*, and of course *GIFs*! Simply blink in Morse code, and it translates in real time that into characters on a web app. No complicated EEG pads or camera - a simple unobtrusive sensor can be placed to read blinks!
+Using a modified version of **Morse code**, you can blink out letters and special characters into full words. In addition to transcribing what an otherwise non-communicative person would say, it integrates with various services that people would normally use, such as **weather**, **news**, and of course **GIFs**! Simply blink in Morse code, and it translates in real time that into characters on a web app. No complicated EEG pads or camera - a simple unobtrusive sensor can be placed to read blinks!
 
 ## How we built it
 
@@ -24,7 +24,7 @@ Another implication was actually mounting the sensor in a way that would be stab
 
 ## Accomplishments that we're proud of
 
-We are proud of the fact that we could solve a real world problem that we think would be applicable to a lot of people who aren't able to communicate. We think that the main point of PennApps is to *build a better future* and we're proud that we found a real, affecting problem and could solve it effectively.
+We are proud of the fact that we could solve a real world problem that we think would be applicable to a lot of people who aren't able to communicate. We think that the main point of PennApps is to **build a better future** and we're proud that we found a real, affecting problem and could solve it effectively.
 
 ## What we learned
 
